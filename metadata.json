@@ -1,0 +1,7 @@
+{
+  "name": "E-Munaqasyah TPQ",
+  "description": "A comprehensive digital grading system for TPQ Munaqasyah exams, featuring student management, multi-subject scoring, and AI-powered performance analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
